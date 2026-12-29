@@ -4,11 +4,11 @@ class BitgarthWeb < Formula
   license "AGPL-3.0-only"
 
   if OS.mac?
-    url "https://github.com/BitGarth/bitgarth/releases/download/v0.5.0/bitgarth-web-v0.5.0-macos-aarch64.tar.gz"
-    sha256 "9fa0d0a6a8bd1ddfc7d60e5a0db8c607bdd1e2975605149af2c692638ad6a85d"
+    url "https://github.com/BitGarth/bitgarth/releases/download/v0.5.1/bitgarth-web-v0.5.1-macos-aarch64.tar.gz"
+    sha256 "3e689e40582557939cec65e0754bb31de322a823a35dafe826c57d28492eb24f"
   else
-    url "https://github.com/BitGarth/bitgarth/releases/download/v0.5.0/bitgarth-web-v0.5.0-linux-x86_64-gnu.tar.gz"
-    sha256 "ad057f8982840d484b497e466c27a3ea5ce91c286c3454648078e70032e2da13"
+    url "https://github.com/BitGarth/bitgarth/releases/download/v0.5.1/bitgarth-web-v0.5.1-linux-x86_64-gnu.tar.gz"
+    sha256 "1a2913c14f81b5768000890c7659c223d7ace73ba5a3cd50399f71915608ff32"
   end
 
   on_macos do
@@ -21,7 +21,7 @@ class BitgarthWeb < Formula
   end
 
   resource "license" do
-    url "https://raw.githubusercontent.com/BitGarth/bitgarth/v0.5.0/LICENSE.md"
+    url "https://raw.githubusercontent.com/BitGarth/bitgarth/v0.5.1/LICENSE.md"
     sha256 "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
   end
 
